@@ -1,0 +1,161 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #2ecc71; /* default green */
+    color: white;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* Light background */
+body.light-bg {
+    background-color: white;
+    color: black;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.navbar a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: inherit;
+    font-weight: bold;
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    flex-wrap: wrap;
+}
+
+/* Product Info */
+.product-info {
+    width: 45%;
+    min-width: 300px;
+}
+
+.product-info h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.product-info p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.product-info h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Color dots */
+.colors {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.colors span {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid white;
+    transition: transform 0.2s ease;
+}
+
+.colors span:hover {
+    transform: scale(1.2);
+}
+
+/* Individual colors */
+.green { background: #2ecc71; }
+.red { background: #e74c3c; }
+.blue { background: #3498db; }
+.orange { background: #e67e22; }
+.purple { background: #9b59b6; }
+.black { background: #000; }
+.white { background: #bfbcbc; border: 2px solid black; }
+
+/* Button */
+.buy-btn {
+    padding: 12px 30px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    background: black;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.buy-btn:hover {
+    transform: scale(1.05);
+}
+
+body.light-bg .buy-btn {
+    background: white;
+    color: black;
+    border: 1px solid black;
+}
+
+/* Product Image */
+.product-image {
+    width: 50%;
+    min-width: 320px;
+    height: 700px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: visible;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;   /* 🚫 no vertical scroll */
+}
+
+/* Main jacket image */
+.product-image img#jacket {
+    width: auto;
+    height: 100%;
+    max-height: 700px;
+    z-index: 2;
+    object-fit: contain;
+}
+
+/* Blurred background jackets */
+.blurred-background {
+    position: absolute;
+    width: auto;
+    height: 80%;
+    aspect-ratio: 2 / 3;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    filter: blur(20px);
+    opacity: 0.4;
+    /* top: 140px; */
+    bottom: 0;
+    z-index: 1;
+}
+
+.blurred-background.left { left: -60px; }
+.blurred-background.right { right: -60px; }

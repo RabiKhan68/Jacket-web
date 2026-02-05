@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuptse Jacket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-green">
+
+    <header class="navbar">
+        <h1 class="logo">THE NORTH FACE</h1>
+        <nav>
+            <a href="#">MEN</a>
+            <a href="#">WOMEN</a>
+            <a href="#">CHILDREN</a>
+            <a href="#">SHOES</a>
+            <a href="#">ABOUT US</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- Product Info -->
+        <div class="product-info">
+            <h2>NUPTSE JACKET</h2>
+            <p>
+                Built for mountain and city life, the iconic 1996
+                Retro Nuptse Jacket has an unmistakable
+                silhouette and delivers lightweight warmth.
+            </p>
+            <h3>$299.00</h3>
+
+            <!-- Color Options -->
+            <div class="colors">
+                <span onclick="changeColor('green')" class="color green"></span>
+                <span onclick="changeColor('red')" class="color red"></span>
+                <span onclick="changeColor('blue')" class="color blue"></span>
+                <span onclick="changeColor('orange')" class="color orange"></span>
+                <span onclick="changeColor('purple')" class="color purple"></span>
+                <span onclick="changeColor('black')" class="color black"></span>
+                <span onclick="changeColor('white')" class="color white"></span>
+            </div>
+
+            <button class="buy-btn">Add to Cart</button>
+        </div>
+
+        <!-- Product Image -->
+        <div class="product-image">
+            <img id="jacket" src="images/jacket-green.png" alt="Nuptse Jacket">
+            <div class="blurred-background left"></div>
+            <div class="blurred-background right"></div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
